@@ -1,0 +1,15 @@
+input{
+    width: 150px;
+    height: 20px;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px 20px;
+    flex: 16px;
+}
+
+button{
+    width: 100px;
+    height: 35px;
+    border: 2px solid black;
+    border-radius: 10px;
+}

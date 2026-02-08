@@ -1,0 +1,11 @@
+button{
+    width: 150px;
+    height: 35px;
+    border: 2px solid black;
+}
+
+input{
+    width: 200px;
+    height: 25px;
+    border: 2px solid black;
+}

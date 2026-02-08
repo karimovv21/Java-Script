@@ -1,0 +1,17 @@
+.box-A{
+    width: 600px;
+    height: 600px;
+    background-color: blue;
+}
+
+.box-B{
+    width: 400px;
+    height: 400px;
+    background-color: yellow;
+}
+
+.box-C{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+}
